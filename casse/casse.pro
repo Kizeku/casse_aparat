@@ -10,17 +10,20 @@ SOURCES += \
     case_wind.cpp \
     main.cpp \
     mainwindow.cpp \
-    pay_wind.cpp
+    pay_wind.cpp \
+    welcom_window.cpp
 
 HEADERS += \
     case_wind.h \
     mainwindow.h \
-    pay_wind.h
+    pay_wind.h \
+    welcom_window.h
 
 FORMS += \
     case_wind.ui \
     mainwindow.ui \
-    pay_wind.ui
+    pay_wind.ui \
+    welcom_window.ui
 
 # Default rules for deployment.
 qnx: target.path = /tmp/$${TARGET}/bin
